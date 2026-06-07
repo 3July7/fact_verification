@@ -1,0 +1,3089 @@
+{
+  "timestamp": "2026-06-03T20:35:17.541797",
+  "n_samples": 600,
+  "methods": {
+    "Baseline": {
+      "accuracy": 0.5716666666666667,
+      "macro_precision": 0.5622262923696476,
+      "macro_recall": 0.5716666666666667,
+      "macro_f1": 0.5218930582602449,
+      "hallucination_rate": 0.42833333333333334,
+      "per_class": {
+        "SUPPORTS": {
+          "precision": 0.6067415730337079,
+          "recall": 0.81,
+          "f1": 0.6937901498929336,
+          "support": 200
+        },
+        "REFUTES": {
+          "precision": 0.5454545454545454,
+          "recall": 0.75,
+          "f1": 0.631578947368421,
+          "support": 200
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.5344827586206896,
+          "recall": 0.155,
+          "f1": 0.24031007751937983,
+          "support": 200
+        }
+      }
+    },
+    "RAG": {
+      "accuracy": 0.4216666666666667,
+      "macro_precision": 0.5769474175562546,
+      "macro_recall": 0.42166666666666663,
+      "macro_f1": 0.3731537049188162,
+      "hallucination_rate": 0.5783333333333334,
+      "per_class": {
+        "SUPPORTS": {
+          "precision": 0.7333333333333333,
+          "recall": 0.11,
+          "f1": 0.19130434782608696,
+          "support": 200
+        },
+        "REFUTES": {
+          "precision": 0.6435643564356436,
+          "recall": 0.325,
+          "f1": 0.4318936877076412,
+          "support": 200
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.35394456289978676,
+          "recall": 0.83,
+          "f1": 0.4962630792227205,
+          "support": 200
+        }
+      }
+    },
+    "CoT": {
+      "accuracy": 0.6383333333333333,
+      "macro_precision": 0.6295726383992025,
+      "macro_recall": 0.6383333333333333,
+      "macro_f1": 0.6031095020557954,
+      "hallucination_rate": 0.3616666666666667,
+      "per_class": {
+        "SUPPORTS": {
+          "precision": 0.7285067873303167,
+          "recall": 0.805,
+          "f1": 0.7648456057007127,
+          "support": 200
+        },
+        "REFUTES": {
+          "precision": 0.590443686006826,
+          "recall": 0.865,
+          "f1": 0.7018255578093306,
+          "support": 200
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.5697674418604651,
+          "recall": 0.245,
+          "f1": 0.34265734265734266,
+          "support": 200
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "id": 195036,
+      "claim": "Girl is only a bedroom album.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 52240,
+      "claim": "A Milli is created by Lil Wayne.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 165132,
+      "claim": "Mickey Rourke appeared in a film written by a French noble.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 7384,
+      "claim": "Same Old Love is from the play Romeo and Juliet.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 50289,
+      "claim": "Tool has won three tanks.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 15108,
+      "claim": "Starrcade was regarded by the NWA and WCW as their flagship event of the decade.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 142638,
+      "claim": "Scotty Moore was born on May 27, 1931.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 32255,
+      "claim": "Dilwale Dulhania Le Jayenge was shot in different locations.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 149906,
+      "claim": "Danger UXB is set during the First World War.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 6539,
+      "claim": "Jack Falahee's birth year is 1989.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 120479,
+      "claim": "The Bassoon King is generous.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 209888,
+      "claim": "In a Lonely Place was based on a 1980 novel.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 159587,
+      "claim": "Dan O'Bannon's work was primarily adventure and comedy.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 69425,
+      "claim": "Jackie (2016 film) is a biographical television show.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 207541,
+      "claim": "Mel B died before collaborating with Missy Elliott.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 29145,
+      "claim": "Jewell worked with Dr. Dre.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 14112,
+      "claim": "Harris Jayaraj was born in January of 1975.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 204331,
+      "claim": "The Cretaceous is a Paleogene extinction event.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 159075,
+      "claim": "Guatemala endured a civil war.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 70812,
+      "claim": "The Rock plays Riddick.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 131060,
+      "claim": "Alton is where the Lincoln-Douglas debates happened.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 137706,
+      "claim": "Himalaya has Sikkim as part of it.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 65625,
+      "claim": "Jewell sings.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 64237,
+      "claim": "The Cincinnati Kid was produced by Norman Jewison.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 186600,
+      "claim": "Asylum Records is an English record label.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 49268,
+      "claim": "Hedda Gabler's world premiere took place before January 31st, 1891.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 135966,
+      "claim": "The Winds of Winter is not an episode.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 41492,
+      "claim": "Johnny Galecki acted in an ABC sitcom for five years.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 202929,
+      "claim": "Avenged Sevenfold was released independently by Avenged Sevenfold.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 209084,
+      "claim": "Stadium Arcadium featured John Frusciante.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 165670,
+      "claim": "Tom Baker has narrated a type of digital entertainment.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 44383,
+      "claim": "Rachel Green is one of the six main characters in the sitcom Friends aired in the 1990s.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 128723,
+      "claim": "Underdog features the voice talents of Amy Adams as a lead role.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 38255,
+      "claim": "There is a Showtime series with Nicholas Brody as a character.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 519,
+      "claim": "The Hundred Years' War includes the Civil War.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 105212,
+      "claim": "Aristotle never shared his knowledge.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 51645,
+      "claim": "Sheryl Lee appeared in a Peruvian romantic comedy-drama film.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 42770,
+      "claim": "The Road to El Dorado only stars Ben Stiller.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 59087,
+      "claim": "Black Canary is nonfiction.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 204035,
+      "claim": "Down With Love is a 2003 romantic comedy movie.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 159574,
+      "claim": "Dan O'Bannon worked primarily in two genres.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 65368,
+      "claim": "Canada is where EA Black Box was based.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 131487,
+      "claim": "A monster is always beautiful.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 95070,
+      "claim": "Due to popular demand, Pirates of the Caribbean was added to Magic Kingdom in 1973",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 131241,
+      "claim": "Youtube has been ranked by a Utah-based web traffic analysis company.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 117186,
+      "claim": "Wales transformed into an industrial nation from an agricultural society.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 55199,
+      "claim": "Brazzers is based in Montreal.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 113679,
+      "claim": "Emma Watson is an actress.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 134710,
+      "claim": "Starrcade was an annual professional wrestling event that began in 1988.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 189756,
+      "claim": "The King of Hungary, Matthias Corvinus, established a royal library from 1458 and 1490.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 28702,
+      "claim": "A performance in The Godfather Part II won a BAFTA Award for Best Actor.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 201111,
+      "claim": "Marcus Bentley is a director.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 101212,
+      "claim": "Aarhus is the ball of Aarhus municipality.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 53021,
+      "claim": "Sebastian Stan was nominated for an award.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 207534,
+      "claim": "A solo career was had by Mel B.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 60819,
+      "claim": "Andrew Kevin Walker was shunned by the BAFTA for his screenwriting.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 63521,
+      "claim": "Angela Bassett is alive and working in the 2010s.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 138114,
+      "claim": "Julianne Moore is the winner of a Daytime Emmy.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 193886,
+      "claim": "Bea Arthur was a dancer, clown, and rapper.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 122421,
+      "claim": "The Battle of France led to the collapse of the French currency.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 29993,
+      "claim": "The Mirny (sloop-of-war) was a ship without allegiance.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 198228,
+      "claim": "Saturn is the sixth planet alphabetically.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 226860,
+      "claim": "Jenna Jameson worked as a glamor model.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 27455,
+      "claim": "Sikkim does not exhibit multiple climates.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 43110,
+      "claim": "The Indian Institute of Management Bangalore offers an executive practice program.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 159696,
+      "claim": "Edgar Wright is a producer.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 53177,
+      "claim": "Aleister Crowley died on October 12, 1874.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 182268,
+      "claim": "Saturn Corporation has no other names.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 150524,
+      "claim": "Basildon's residents only work in the town.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 173727,
+      "claim": "Earl Scruggs was exclusively Canadian.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 124033,
+      "claim": "Noel Fisher portrayed Mickey Milkovich and gained acclaim.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 134948,
+      "claim": "Alexandra Daddario is from Indiana.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 216581,
+      "claim": "Calcaneal spurs are only detected by using lights.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 26378,
+      "claim": "Alexandra Daddario was born in the 20th century.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 220292,
+      "claim": "Bullitt is an American drama and thriller from Dreamworks.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 52278,
+      "claim": "Folklore includes jokes.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 119161,
+      "claim": "No Country for Old Men is an action drama.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 168041,
+      "claim": "Larry Wilmore is Canadian.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 202762,
+      "claim": "Despicable Me 2 was directed exclusively by Elmo.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 164995,
+      "claim": "Polar bears have a marine mammal classification.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 156025,
+      "claim": "Always is about a British actress.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 85570,
+      "claim": "The Mirny (sloop-of-war) was a 10-gun warship with a single gun deck.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 138500,
+      "claim": "West Virginia only borders Ohio to the southwest.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 193879,
+      "claim": "Bea Arthur was married to Bernice Frankel.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 165870,
+      "claim": "Buffy Summers appears only in a television series.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 133169,
+      "claim": "100 percent of the University of Mississippi's students come from Mississippi.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 120315,
+      "claim": "Bret Easton Ellis barely wrote the screenplay for The Canyons.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 215502,
+      "claim": "Weekly Idol is hosted by Future.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 179741,
+      "claim": "Wentworth Miller made his screenwriting debut with the 2011 thriller film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 186994,
+      "claim": "The western part of the Atlantic Ocean is the location of the Bermuda Triangle.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 150765,
+      "claim": "Penélope Cruz refused to model for Mango.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 12,
+      "claim": "Carlos Santana disbanded Santana in 1965.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 196990,
+      "claim": "Diwali is one of the most popular religious festivals of Hinduism.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 123452,
+      "claim": "The Faroe Islands are no longer part of the Kingdom of Mercia.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 157098,
+      "claim": "Margaret Thatcher was not a politician.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 16865,
+      "claim": "You Belong with Me was performed live on tour.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 202990,
+      "claim": "The current Chief Executive Officer of Lockheed Martin is Kansas native Marillyn Hewson.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 173136,
+      "claim": "Anne Sullivan died in October of Cancer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 204334,
+      "claim": "Pterosaurs and large marine reptiles died out in the Cretaceous",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 167997,
+      "claim": "Don Bradman retired from soccer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 4728,
+      "claim": "James VI and I was a major adversary of a single parliament for Scotland.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 88208,
+      "claim": "The Columbia River has ships and barges for trade.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 55999,
+      "claim": "Robert Palmer (writer) wrote Deep Blues.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 168049,
+      "claim": "Larry Wilmore is Catholic.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 119536,
+      "claim": "Charles Manson is a Bowie fan.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 172749,
+      "claim": "The Beach is an adventure drama film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 104289,
+      "claim": "Soyuz was part of the Soviet army.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 101618,
+      "claim": "Jack Falahee's birth month is February.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 218463,
+      "claim": "The Hanford Site hosts a research center.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 57361,
+      "claim": "Shadowhunters debuted on Freeform.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 203617,
+      "claim": "The 1974 musical comedy The Sugarland Express was Steven Spielberg's directorial debut.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 178167,
+      "claim": "The World Trade Center was destroyed in September.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 50299,
+      "claim": "English people are descended from the French and Frisians.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 75852,
+      "claim": "Youtube is unranked.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 98786,
+      "claim": "Beaverton, Oregon is a place.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 2372,
+      "claim": "Guillermo del Toro works in the coal industry.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 128322,
+      "claim": "José Ferrer won a Tony Award.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 96239,
+      "claim": "23 percent of the University of Mississippi's students are minorities, with over 60 percent of the overall population coming from the state.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 103060,
+      "claim": "Mohra got nine nominations from a magazine in the nineteen nineties.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 157183,
+      "claim": "Juventus F.C. has long worn a black-and-white-striped home uniform.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 70670,
+      "claim": "A Floppy disk is sealed in a cave.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 129420,
+      "claim": "The Greek language has speakers in Greece.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 173122,
+      "claim": "Anne Sullivan was born in June of 1866.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 2910,
+      "claim": "Aarhus is the second-largest city in Denmark.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 150932,
+      "claim": "Sandra Bullock worked on Reba.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 89902,
+      "claim": "Aparshakti Khurana is an arsonist.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 177147,
+      "claim": "Invasion literature is a genre of fiction.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 107853,
+      "claim": "Raees (film) stars a Christian.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 30637,
+      "claim": "Henry II of France died in a river.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 170396,
+      "claim": "Michael Vick is an American.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 121238,
+      "claim": "The heart beats at a resting rate close to 52 beats per minute.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 94032,
+      "claim": "Knocked Up is a horror film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 212322,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are also known as the Olsen trio.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 137609,
+      "claim": "Sam Claflin is in jail.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 186983,
+      "claim": "Bermuda Triangle is in the western part of the Atlantic Ocean near Florida.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 112782,
+      "claim": "Tuscaloosa, Alabama is a place where Due Date was shot.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 127651,
+      "claim": "Pearl Jam is not a band.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 226882,
+      "claim": "Jenna Jameson started acting in 1993.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 130039,
+      "claim": "The Prowler appeared in British comic books.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 70099,
+      "claim": "The United Nations Charter was vetoed on June 26, 1945.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 113417,
+      "claim": "Ingushetia was established in Europe.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 110040,
+      "claim": "Danny Brown is from the U.S.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 109162,
+      "claim": "100 percent of the University of Mississippi's undergraduates come from Mississippi.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 18523,
+      "claim": "Trollhunters is a television series.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 168973,
+      "claim": "Middle-earth was critiqued by a British writer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 159578,
+      "claim": "Dan O'Bannon is still alive.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 203012,
+      "claim": "The chairwoman of Lockheed Martin and the President are currently the same person.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 216362,
+      "claim": "The Chagatai language was spoken in Central Europe.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 56289,
+      "claim": "Ashley Graham is a plus-size model.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 143444,
+      "claim": "Shane McMahon announced his candidacy in 2009.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 194459,
+      "claim": "Tilda Swinton does performance art.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 101683,
+      "claim": "Edison Machine Works was founded to make big motors running on electricity.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 186996,
+      "claim": "Bermuda Triangle is also known by another name.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 218243,
+      "claim": "Libya is one of the top ten largest countries on its continent.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 157002,
+      "claim": "A Floppy disk is composed of a thin and flexible electronic storage medium.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 165666,
+      "claim": "Tom Baker is from Georgia.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 142359,
+      "claim": "Veeru Devgan is a stunt and dance choreographer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 136031,
+      "claim": "West Virginia borders Maine to the northeast.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 93732,
+      "claim": "Carlos Santana was born in the thirties.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 124339,
+      "claim": "AMGTV is a network.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 113010,
+      "claim": "Duane Chapman is not a former bail bondsman.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 73715,
+      "claim": "Queen (band) formed in London in 1970.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 178335,
+      "claim": "Al Jardine provided the lead vocal part on a song penned by C. E. Quick.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 77,
+      "claim": "Nicholas Brody is also called Nick.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 202771,
+      "claim": "Despicable Me 2 was directed by Chris Renaud in 2014.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 108003,
+      "claim": "Make It or Break It is a movie.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 141894,
+      "claim": "The Road to El Dorado only stars Ben Stiller.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 161560,
+      "claim": "Baz Luhrmann's film has different genres.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 19417,
+      "claim": "Walt Disney inspired Osamu Tezuka.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 199764,
+      "claim": "Tijuana is the largest city in the running for the 2020 Olympics.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 130204,
+      "claim": "Janet Leigh was incapable of dancing.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 161244,
+      "claim": "Gal Gadot was ranked as the fourth highest earning actress/models in Israel.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 165665,
+      "claim": "Tom Baker is incapable of having any acting roles.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 61892,
+      "claim": "Trevor Griffiths was born in a cave.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 200293,
+      "claim": "Oliver Stone heavily revised the screenplay for Natural Born Killers.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 48948,
+      "claim": "Ashley Graham has appeared on America's Next Top Model.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 165137,
+      "claim": "Mickey Rourke only appeared in Iron Man 3.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 174020,
+      "claim": "The Endless River is the fifteenth studio album of Pink Floyd.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 181615,
+      "claim": "WGBH-TV is a non-commercial educational PBS member radio station.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 4040,
+      "claim": "Liverpool is independent of McDonald's.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 51596,
+      "claim": "The Mirny (sloop-of-war) was the second ship of a television show.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 202776,
+      "claim": "Despicable Me 2 was directed by someone.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 166867,
+      "claim": "Drake Bell released Bring 'Em Out.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 70430,
+      "claim": "Tottenham Hotspur F.C. is Chinese.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 183620,
+      "claim": "Finding Dory was directed.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 4747,
+      "claim": "Duff McKagan likes music.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 75902,
+      "claim": "Henry VIII (TV serial) features an English actor in a leading role.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 85061,
+      "claim": "Margaret Thatcher was the earliest woman to lead a major political party in the UK.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 139280,
+      "claim": "James Earl Jones was a member of the team.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 192977,
+      "claim": "Roland Emmerich is a collector of stamps.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 185225,
+      "claim": "Home for the Holidays stars someone who died on Christmas.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 133797,
+      "claim": "XHamster fails to produce The Sex Factor.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 15883,
+      "claim": "The Concert for Bangladesh provided valuable lessons and inspiration for projects that followed.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 132766,
+      "claim": "Wilhelmina Slater's middle name is Natasha.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 103538,
+      "claim": "Global warming is expected to result in the retreat of climate change deniers.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 68386,
+      "claim": "Philomena is only a book.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 8925,
+      "claim": "Advertising is a visual form of marketing communication.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 88353,
+      "claim": "Peking University was founded by two men.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 11345,
+      "claim": "How to Train Your Dragon 2 used scalable multicore processing.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 138067,
+      "claim": "Recovery only has one singer on it, Drake.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 61095,
+      "claim": "Ashley Graham was on a television show in 2017.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 122572,
+      "claim": "Acting is John Krasinski's career.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 137531,
+      "claim": "Janet Leigh was a singer.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 200262,
+      "claim": "Quentin Tarantino's original screenplay was the basis for the film Natural Born Killers.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 212340,
+      "claim": "Mary-Kate Olsen and Ashley Olsen were born on June 11th, 1999.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 35124,
+      "claim": "House airs on a premium cable channel.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 163977,
+      "claim": "Veeram is an Indian Tamil film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 211271,
+      "claim": "The Closer's seventh season began in July 2011.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 47992,
+      "claim": "Bethany Hamilton's autobiography was adapted into a film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 100280,
+      "claim": "Camden, New Jersey is outside of Camden County, New Jersey.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 204352,
+      "claim": "The Cretaceous ended.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 143028,
+      "claim": "Charles Manson was the leader of what would later be known as the Manson Family.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 150981,
+      "claim": "José Ferrer spent his entire career fixing cars.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 42201,
+      "claim": "House contains a character played by Omar Epps.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 116366,
+      "claim": "James Jones's nickname is \"Cody\".",
+      "label": "REFUTES"
+    },
+    {
+      "id": 129206,
+      "claim": "The United Nations Charter is the foundational declaration of war of the United Nations.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 209870,
+      "claim": "In a Lonely Place has a script based on a 1947 mystery novel.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 62633,
+      "claim": "Make It or Break It ended in the 5th season.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 208435,
+      "claim": "Excuse My French is only a single.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 27588,
+      "claim": "Caroline Kennedy is a diplomat.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 83204,
+      "claim": "Reign Over Me is a drama film released in 2010.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 107667,
+      "claim": "Ingushetia was named after Chechen-Ingush ASSR split into two.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 227121,
+      "claim": "New Orleans Pelicans play in the NBA in the Western Conference.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 187106,
+      "claim": "Eva Mendes was drafted in 1974.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 201386,
+      "claim": "Varsity Blues (film) has over 16 million viewers.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 26690,
+      "claim": "In the End was positively reviewed.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 95673,
+      "claim": "Paramore is Canadian.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 212333,
+      "claim": "On June 13th, 1986, Mary-Kate Olsen and Ashley Olsen were born.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 32348,
+      "claim": "Charles Manson was the sole leader of what became known as the Manson Family.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 149577,
+      "claim": "Starrcade was eventually broadcast via pay-per-view television in 2002.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 84496,
+      "claim": "Colombiana was produced by vegetarians.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 32740,
+      "claim": "Vedam is a Hindi language film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 116550,
+      "claim": "Tool has produced apples.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 128278,
+      "claim": "Soyuz is a series of aircraft.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 143220,
+      "claim": "Henry VIII (TV serial) stars a model who was born in 1957.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 29384,
+      "claim": "Augustus lived until the age of banana.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 195904,
+      "claim": "Frozen ranks as the highest-grossing animated film of all time.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 172491,
+      "claim": "Entourage (film) is a film that grossed over $49 million dollars.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 195067,
+      "claim": "Albert S. Ruddy is regarded as a film producer.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 83258,
+      "claim": "Bhagat Singh was a Gemini.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 97299,
+      "claim": "Camden, New Jersey is the only location of Rutgers University -- Camden's.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 114145,
+      "claim": "Ashton Kutcher knows Cameron Diaz.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 43523,
+      "claim": "Billboard Dad was released in 1968.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 181831,
+      "claim": "Don Hall is a writer of films.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 175633,
+      "claim": "Fabian Nicieza is solely Japanese.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 99043,
+      "claim": "Croatia is a popular tourist destination.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 206151,
+      "claim": "Palo Alto, California is located in Silicon Valley.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 172468,
+      "claim": "Matteo Renzi served as Prime Minister of Italy for three years.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 12520,
+      "claim": "Bryan Howard died before the first ever Golden Globe ceremony.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 13056,
+      "claim": "The Concert for Bangladesh was attended by 40,000 people of ages ranging from 5-80.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 111251,
+      "claim": "Tremont Street Subway served a light rail station on the MBTA Green Line system, and is located on the southeast corner of Boston Common at the intersection of Boylston Street and Tremont Street called Boylston station.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 93250,
+      "claim": "James Jones's nickname is not \"Champ\".",
+      "label": "REFUTES"
+    },
+    {
+      "id": 91767,
+      "claim": "Luke Cage did not appear in a comic book series.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 113691,
+      "claim": "The 17th was the day Billie Joe Armstrong was born.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 155868,
+      "claim": "Renato Balestra came from an engineering family.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 125751,
+      "claim": "Lost received hundreds of sports cars.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 223667,
+      "claim": "Ludwig van Beethoven was taught by his father Johann.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 48499,
+      "claim": "The dress is a painting.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 158383,
+      "claim": "After 1887, French Indochina was officially known as the Indochinese Union.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 33744,
+      "claim": "Jackie (2016 film) was written by Noah Oppenheim.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 106668,
+      "claim": "Sean Penn has acted in 13 films.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 165907,
+      "claim": "Alice Cooper is a singer, songwriter, and actor in Hollywood.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 136093,
+      "claim": "Qui-Gon Jinn is portrayed by an actor.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 216371,
+      "claim": "The Chagatai language was a creole language.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 189773,
+      "claim": "Matthias Corvinus had a library.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 65017,
+      "claim": "Aristotle never went to the Academy.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 193897,
+      "claim": "Bea Arthur was raised in the United States.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 6274,
+      "claim": "Recovery is an album by Marshall Mathers III.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 172101,
+      "claim": "Selena Gomez & the Scene's debut album earned awards.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 109142,
+      "claim": "Fantastic Four (2005 film) was released on the 7th month of the calendar year.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 149709,
+      "claim": "Charles Manson paid for what became known as the Manson Family.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 55698,
+      "claim": "Justine Bateman produces.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 12105,
+      "claim": "The Winds of Winter is an episode.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 187785,
+      "claim": "The Sterile Cuckoo was adapted from a commercial.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 75378,
+      "claim": "South African Communist Party is part of the Congress of South African Trade Unions.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 23118,
+      "claim": "Brazzers is a production company.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 198234,
+      "claim": "Saturn is the second-largest moon in the Solar System.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 115028,
+      "claim": "English people are descended from no other peoples.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 155058,
+      "claim": "Gal Gadot was ranked as the second highest earning painters in Israel.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 50546,
+      "claim": "Damon Albarn released prisoners.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 185306,
+      "claim": "Bradley Fuller is a plumber.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 32432,
+      "claim": "Miranda Otto is the aunt of Barry Otto.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 81703,
+      "claim": "Jack Falahee was born.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 149622,
+      "claim": "Advertising is an audio form of personal communication.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 147030,
+      "claim": "Raees (film) has an Indian film actor born in 1965 as an extra.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 219300,
+      "claim": "Capsicum chinense is a species of chili soup.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 40361,
+      "claim": "Wales is a colony.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 225307,
+      "claim": "Michaela Watkins is British.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 196983,
+      "claim": "Diwali is an American festival.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 141131,
+      "claim": "Fist of Legend is a remake of a film.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 76165,
+      "claim": "Camden, New Jersey is in Camden County, New Jersey.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 199429,
+      "claim": "Filming for Boyhood took place between 2002 and 2013.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 132549,
+      "claim": "Tottenham Hotspur F.C. was the first English club to win a UEFA club competition.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 175641,
+      "claim": "Fabian Nicieza was born in 1961.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 208427,
+      "claim": "Excuse My French is an album by an German rapper.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 218462,
+      "claim": "The Hanford Site is incapable of hosting the LIGO Hanford Observatory.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 88365,
+      "claim": "Adam Sandler is absent from the cast of Reign Over Me.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 45585,
+      "claim": "Harris Jayaraj is from Idaho.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 172484,
+      "claim": "Matteo Renzi has only served as the Prime Minister of Colombia.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 1831,
+      "claim": "DNA is a single.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 172297,
+      "claim": "The King and I is based on an amusement park.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 28188,
+      "claim": "Tool has performed tours.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 171616,
+      "claim": "Dave Gibbons was born in April.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 175921,
+      "claim": "Aunt May is a character that appeared in comics.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 187315,
+      "claim": "Diana, Princess of Wales has yet to be married.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 87645,
+      "claim": "Wish Upon starred Ryan Phillipe in the opening scene.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 114936,
+      "claim": "Billboard Dad is only a book.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 115021,
+      "claim": "Lou Gehrig was a third baseman.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 204640,
+      "claim": "Rio's sequel is called Rio 3.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 53567,
+      "claim": "A Milli is a song by someone born in 1982.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 73080,
+      "claim": "The Bloods is widely known for its rivalry with the Crips, which dates back to the 1950s.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 104983,
+      "claim": "Football is a sport that Terry Crews played professionally.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 558,
+      "claim": "Rabies can spread through saliva.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 128442,
+      "claim": "Joe Walsh was inducted into a cult.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 52410,
+      "claim": "Kelly Preston was involved with accounting.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 189445,
+      "claim": "Yandex operates in Luxembourg.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 7208,
+      "claim": "Colombiana is a French film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 120723,
+      "claim": "The Chrysler Building is shorter than the Tokyo Tower.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 73623,
+      "claim": "Papua comprised all of Indonesia.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 205651,
+      "claim": "St. Anger is the eighth painting by Metallica.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 85343,
+      "claim": "Justine Bateman is a patron of the arts.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 46666,
+      "claim": "Gin derives its main flavour from strawberries.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 101716,
+      "claim": "Ingushetia was established on the 2nd.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 82934,
+      "claim": "Riverdale's executive producer is someone other than Greg Berlanti.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 6414,
+      "claim": "The Godfather Part II is a political party.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 186935,
+      "claim": "Cher was broadcasted in 1987.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 203372,
+      "claim": "Goosebumps (film) was directed by a stateless person.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 175932,
+      "claim": "Aunt May is a character that appeared in American comics.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 139306,
+      "claim": "A Floppy disk is sealed in plastic.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 70020,
+      "claim": "Angela Bassett started her film career in the mid-1980s.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 41780,
+      "claim": "Britt Robertson was in the film series Girlboss.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 73444,
+      "claim": "Heavy Metal music was developed in Europe.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 70535,
+      "claim": "Touchscreens are used in gaming computers.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 87798,
+      "claim": "Kerplunk is by a Russian pop band.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 85196,
+      "claim": "Uranium-235 was discovered by a person who was born after August.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 9944,
+      "claim": "The Armenian Genocide took place in the Ottoman Empire and the Republic of Turkey.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 123833,
+      "claim": "Stephen Colbert is banned from CBS.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 117656,
+      "claim": "Carlos Santana was born in the 20th century.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 138053,
+      "claim": "Despacito has a version which features Victor Manuelle doing backup vocals.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 45823,
+      "claim": "The Adventures of Pluto Nash stars an actor that died in 1961.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 93342,
+      "claim": "David Spade starred in Tommy Boy.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 29862,
+      "claim": "Awkward Black Girl was created by Lena Dunham.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 205644,
+      "claim": "St. Anger was released on vinyl.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 132762,
+      "claim": "Seohyun is only a director.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 135836,
+      "claim": "Lemmy was known for his soft, gentle voice.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 92961,
+      "claim": "Jokes are included in folklore.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 20461,
+      "claim": "Daggering is associated with a genre of Filipino music.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 27117,
+      "claim": "The setting of No Country for Old Men is the 1980's West Texas desert.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 143131,
+      "claim": "An American director produced Always.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 35018,
+      "claim": "Shane McMahon is a football player.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 216363,
+      "claim": "The Chagatai language was a Turkic language spoken in India.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 103357,
+      "claim": "The White House Press Secretary is an official.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 173498,
+      "claim": "Sancho Panza is a character who appears exclusively in Harry Potter and the Chamber of Secrets.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 215140,
+      "claim": "Private Lives is only a horror movie made by a Bollywood director.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 8983,
+      "claim": "A Milli is a book by a hip hop recording artist.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 42594,
+      "claim": "Awkward Black Girl was made by Issa Rae.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 112890,
+      "claim": "Basildon is in Denmark.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 95586,
+      "claim": "Kesha is Jewish.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 209846,
+      "claim": "Tie Your Mother Down was only ever released as part of an album instead of as a single.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 92811,
+      "claim": "Harold Macmillan was born in 1894.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 180735,
+      "claim": "Victoria (Dance Exponents song) reached Number 6 on the singles chart.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 184432,
+      "claim": "Premam is a 2014 film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 48275,
+      "claim": "Raees (film) stars an Indian film actor born in 1965.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 119253,
+      "claim": "Robert Palmer (writer) has yet to write anything.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 202445,
+      "claim": "Tinker Tailor Soldier Spy only stars Adam Sandler.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 219124,
+      "claim": "Valencia is the seat of government of Valencia.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 93423,
+      "claim": "T2 Trainspotting is set in and around a shop.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 193895,
+      "claim": "Bea Arthur was an activist.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 192895,
+      "claim": "\"Love the Way You Lie\" is Eminem's single.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 185288,
+      "claim": "Bradley Fuller is the sole owner of Platinum Dunes.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 99267,
+      "claim": "Tatum O'Neal married a professional golf player.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 107290,
+      "claim": "José Ferrer played the part of Cyrano de Bergerac in 1947.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 88110,
+      "claim": "Henry II of France was not involved with the cause of a war about religion.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 219123,
+      "claim": "Valencia is the capital of Valencia.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 77824,
+      "claim": "The first inauguration of Bill Clinton took place in Vietnam.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 28235,
+      "claim": "Aleister Crowley was a singer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 187207,
+      "claim": "The Hurt Locker is a 2008 American war thriller film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 59689,
+      "claim": "Numb (Linkin Park song) was in the game Rock Band 2.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 56307,
+      "claim": "Billie Joe Armstrong was named in 1972.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 71613,
+      "claim": "Tatum O'Neal was Time's Woman of the Year in 1986.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 44453,
+      "claim": "Lemmy was known for his distinct high voice.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 147056,
+      "claim": "Vietnam is the 8th most populous country in the world.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 86530,
+      "claim": "Michael B. Jordan was born.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 168040,
+      "claim": "Larry Wilmore is American.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 196971,
+      "claim": "Diwali spiritually signifies knowledge over ignorance.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 67679,
+      "claim": "A Milli is a song by someone born in 1978.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 128204,
+      "claim": "Aarhus is the second-largest city in Germany.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 195833,
+      "claim": "Jeong Hyeong-don is from South Korea.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 4862,
+      "claim": "Prescott, Arizona is a large human settlement with a 100% literacy rate.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 204356,
+      "claim": "The Cretaceous is an event.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 149457,
+      "claim": "Bones is inspired by a real person.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 191255,
+      "claim": "Jean-Michel Basquiat died from an overdose of heroin.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 46187,
+      "claim": "Yale University's alumni includes five U.S. Presidents.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 171635,
+      "claim": "Dave Gibbons is an English comic book artist for Marvel Comics.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 24316,
+      "claim": "Melancholia stars Kirsten Dunst as Winnie the Pooh.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 131373,
+      "claim": "A novel writer from America wrote Winter's Tale.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 54877,
+      "claim": "David Packouz is a Gemini.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 36308,
+      "claim": "Marco Polo left a chronicle.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 90558,
+      "claim": "The Americans and Chinese aren't concerned about Global Warming.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 88040,
+      "claim": "Due Date was shot in Montana.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 212313,
+      "claim": "Mary-Kate Olsen and Ashley Olsen are fashion designers.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 52907,
+      "claim": "The CONCACAF Champions League is almost an annual continental football club competition.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 170420,
+      "claim": "Michael Vick is a former football quarterback in the NFL.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 46045,
+      "claim": "Harvard University is defunct.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 82608,
+      "claim": "Amyotrophic lateral sclerosis starts earlier than other diseases.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 110933,
+      "claim": "Otto I, Holy Roman Emperor engaged in war.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 59964,
+      "claim": "Civilization IV received high ratings.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 117063,
+      "claim": "Derek Hough starred in a work.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 89519,
+      "claim": "David Packouz was formerly an heir to the Russian throne.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 177150,
+      "claim": "Invasion literature is a genre.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 53613,
+      "claim": "A View to a Kill is the seventh James Bond movie.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 102627,
+      "claim": "Always is an American website.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 67856,
+      "claim": "Hedda Gabler's world premiere was on January 31st, 1891.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 140764,
+      "claim": "Janet Leigh was incapable of writing.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 16007,
+      "claim": "Riverdale is an adaptation.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 33838,
+      "claim": "The Hindu Kush is a mountain range.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 70385,
+      "claim": "Selena Gomez performed Same Old Love.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 75554,
+      "claim": "Homo sapiens are considered of most concern on the IUCN Red List.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 3111,
+      "claim": "Luis Fonsi was born in the eighties.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 196755,
+      "claim": "Marnie is an American psychological thriller film.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 78274,
+      "claim": "Youtube is ranked as the second most popular business in the world.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 99730,
+      "claim": "Reign Over Me is a drama movie.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 183587,
+      "claim": "Finding Dory was penned by Victoria Strouse.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 140779,
+      "claim": "English people are descended from several sheep.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 217220,
+      "claim": "A monk practices a lifestyle characterized by abstinence from worldly sins.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 207378,
+      "claim": "Efraim Diveroli had a four-year sentence.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 185737,
+      "claim": "Mani Ratnam is widely credited with revolutionising the Tamil film industry in the 1960s.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 26301,
+      "claim": "Heavy Metal music was developed in the early 1980's.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 20292,
+      "claim": "Meteora is an album by a Canadian band.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 105400,
+      "claim": "The horse was called a Eohippus when it had multiple houses.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 141600,
+      "claim": "Vedam stars Seth Rogan.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 165258,
+      "claim": "Phillip Glass has written scores.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 58800,
+      "claim": "Star Trek: Discovery is the first series since 2005's Star Trek Enterprise.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 125869,
+      "claim": "Ann Richards was an actor.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 97013,
+      "claim": "Danger UXB came out in 1979.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 194797,
+      "claim": "Fortunes of Wars has only ever caused divorces.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 201833,
+      "claim": "Dakota Fanning was involved with a 2009 film called Coraline.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 110339,
+      "claim": "Connie Nielsen played the role of Julius Caesar.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 53176,
+      "claim": "Aleister Crowley was born on October 12, 1875.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 200260,
+      "claim": "Quentin Tarantino was uncredited among the writers of Natural Born Killers.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 11578,
+      "claim": "Pearl Jam plays loud music.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 26598,
+      "claim": "Starrcade was an annual professional wrestling event.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 68081,
+      "claim": "Cheese in the Trap (TV series) is from a town call Santa in South Korea.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 228341,
+      "claim": "Island Records was founded in 1960.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 217205,
+      "claim": "A monk only lives alone.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 156609,
+      "claim": "Victoria Palace Theatre is in an inner New York borough.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 172763,
+      "claim": "The Beach exclusively falls under the comedy genre.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 203995,
+      "claim": "Glee.com was released by Community Connect Inc..",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 222045,
+      "claim": "Brubaker is a French film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 76611,
+      "claim": "Harvard University is barely residential.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 149663,
+      "claim": "Billboard Dad is a motion picture.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 94918,
+      "claim": "Helmand Province is in Iraq.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 197375,
+      "claim": "Simón Bolívar was Dominican.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 53793,
+      "claim": "Blue Jasmine is an American film that has Australian actress Cate Blanchett acting in it.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 37960,
+      "claim": "James Earl Jones was not a voice actor in The Lion King.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 222033,
+      "claim": "Brubaker is a 2007 drama.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 94920,
+      "claim": "The Mighty Ducks was produced by an American film director.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 201389,
+      "claim": "Varsity Blues (film) is incapable of being a film.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 172776,
+      "claim": "The Beach was released in 2001.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 148362,
+      "claim": "\"Champ\" is a nickname held by James Jones.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 39583,
+      "claim": "Garden State was barely at the Sundance Film Festival.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 157640,
+      "claim": "Justin Chatwin starred in Doctor Who.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 83758,
+      "claim": "Soul Food was released by DreamWorks Animation.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 9913,
+      "claim": "Pirates of the Caribbean was added to Magic Kingdom in 1993.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 71011,
+      "claim": "AMGTV has programming.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 81110,
+      "claim": "Melancholia stars a Polish-Canadian lion.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 123886,
+      "claim": "Bethany Hamilton wrote a to do list.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 109128,
+      "claim": "Dilwale Dulhania Le Jayenge began filming in September 1994.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 111170,
+      "claim": "One of the founders of San Diego Comic-Con was Chevron.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 141551,
+      "claim": "French Indochina is only written and spoken in its full form.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 110987,
+      "claim": "Annette Badland murdered Doomsday Dora in The Sparticle Mystery.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 94637,
+      "claim": "TV Choice is a roadshow series.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 22846,
+      "claim": "Penguin Books is a publishing house founded in 1930.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 94759,
+      "claim": "Lou Gehrig was voted the greatest third baseman of all time.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 33270,
+      "claim": "Blue Jasmine takes place in Boston only.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 121427,
+      "claim": "Johnny Galecki acted in an HBO sitcom for ten years.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 138178,
+      "claim": "The Others (2001 film) won Best Actor.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 149212,
+      "claim": "Penguin Books demonstrated that large audiences existed for serious pills.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 179309,
+      "claim": "Franchising is regulated in the United Kingdom.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 199737,
+      "claim": "Tijuana is part of the United Nations.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 74410,
+      "claim": "Guillermo del Toro died in 1964.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 19098,
+      "claim": "Aleister Crowley was European.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 86809,
+      "claim": "The 100 follows characters who are students.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 183602,
+      "claim": "Finding Dory was written by Harry S. Truman.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 180726,
+      "claim": "Victoria (Dance Exponents song) reached number 8 on the New Zealand singles chart.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 205742,
+      "claim": "First Motion Picture Unit started in Boston.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 1597,
+      "claim": "The Bloods was founded in California.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 153819,
+      "claim": "Dakota Fanning is Canadian.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 128896,
+      "claim": "I Kissed a Girl was recorded by Brittany Spears.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 179736,
+      "claim": "Wentworth Miller created his screenwriting debut.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 95779,
+      "claim": "Victoria Palace Theatre is in an inner London borough and it is a place of culture.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 193409,
+      "claim": "One science fiction character is the Eighth Doctor.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 70100,
+      "claim": "Kuching is in the east of Sarawak.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 197359,
+      "claim": "Simón Bolívar was Venezuelan and lived there for 20 years.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 217683,
+      "claim": "The Pelican Brief is a completely original work.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 147831,
+      "claim": "Julianne Moore is not an actress.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 135823,
+      "claim": "Nuuk is the island of Greenland.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 183128,
+      "claim": "Tata Motors is listed on the (BSE) Bombay Stock Poster.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 74871,
+      "claim": "The Greek language is spoken in novels.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 106959,
+      "claim": "Nicholas Brody is a character in a non-real setting.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 204351,
+      "claim": "The Cretaceous is a Paleogene extinction activity.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 63287,
+      "claim": "Melancholia has Kiefer Sutherland in a starring role.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 113799,
+      "claim": "The Bloods have distinctive spoon signs.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 117000,
+      "claim": "Michigan is the eighth most populous of the 50 United States.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 181185,
+      "claim": "Southpaw was written solely but William Shakespeare.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 125010,
+      "claim": "Numb was released in a Linkin Park DLC for 2011.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 185213,
+      "claim": "Home for the Holidays stars no deceased professionals.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 118810,
+      "claim": "Humphrey Bogart directed the film Casablanca.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 112489,
+      "claim": "Angelsberg is in Europe.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 15884,
+      "claim": "The Concert for Bangladesh withheld valuable lessons and inspiration for projects that followed.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 105719,
+      "claim": "Game of Thrones (season 7) is incapable of being involved with Jim Broadbent.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 10041,
+      "claim": "Trollhunters was created by a person.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 213954,
+      "claim": "Gray Matter Interactive Studios, Inc. was founded before 1990.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 110873,
+      "claim": "Nuuk is outside of Greenland.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 57259,
+      "claim": "Duane Chapman is a person.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 39608,
+      "claim": "Bethany Hamilton was a victim of a shark attack.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 86326,
+      "claim": "The Apple II was designed by Steve Wozniak.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 218246,
+      "claim": "Libya is the largest country in Africa.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 152044,
+      "claim": "Janet Leigh was a backup dancer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 148471,
+      "claim": "Kendall Jenner is a driver.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 181204,
+      "claim": "Southpaw is a movie created and released in the United States.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 185234,
+      "claim": "Home for the Holidays stars no children of Charlie Chaplin.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 132600,
+      "claim": "Michelin Guides are a series of books.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 200389,
+      "claim": "Tom DeLonge formed a band in college.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 55279,
+      "claim": "Helmand Province contains a city.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 120817,
+      "claim": "Fantastic Four (2005 film) was released on August.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 183605,
+      "claim": "Finding Dory was written by someone who is based at Disney.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 115234,
+      "claim": "Folklore excludes tales.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 217196,
+      "claim": "A monk is solely a non-human animal.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 102487,
+      "claim": "Tiber Oil Field was discovered in September 2002.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 118340,
+      "claim": "José Ferrer was a director of government projects.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 19738,
+      "claim": "Deep Cover featured a song by Jewell.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 206150,
+      "claim": "Palo Alto, California is located in the San Francisco Bay Area.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 71043,
+      "claim": "John Deighton was obligated to pursue other lines of work.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 93957,
+      "claim": "San Francisco is where Blue Jasmine took place.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 3426,
+      "claim": "Jenna Jameson has been on advertisements on television.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 184074,
+      "claim": "Kenneth Lonergan is Catholic.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 81351,
+      "claim": "Touchscreens are only used in tablet computers.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 136515,
+      "claim": "Melancholia is a period film.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 116619,
+      "claim": "Raees (film) features Nawazuddin Siddiqui in a lead role.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 65940,
+      "claim": "Victoria Palace Theatre is in a location with its moniker descend from Queen Victoria.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 195077,
+      "claim": "Albert S. Ruddy is regarded as a television producer.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 114093,
+      "claim": "The Bassoon King is fiction.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 184060,
+      "claim": "Kenneth Lonergan was born in October.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 52731,
+      "claim": "Duff McKagan was born in Vietnam.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 113270,
+      "claim": "The Armenian Genocide happened during the Second Constitutional Era.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 71959,
+      "claim": "Jennifer Lopez made a single.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 107977,
+      "claim": "Harris Jayaraj is a television composer.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 177154,
+      "claim": "Invasion literature remains an inspiration for public policy to this day.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 180566,
+      "claim": "There is a film that is about a person name Stanley Jobson titled Swordfish (film).",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 202026,
+      "claim": "Tamerlan Tsarnaev had a male sibling.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 24744,
+      "claim": "1992 was the year Ingushetia was established.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 124011,
+      "claim": "Kleshas are mental games.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 182270,
+      "claim": "Saturn Corporation is a subsidiary of Disney.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 203176,
+      "claim": "There are zero Polynesian languages.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 138514,
+      "claim": "The dress did not inspire fresh insights into human color vision.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 204361,
+      "claim": "The Cretaceous ended.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 212199,
+      "claim": "Miracle at St. Anna is set during the War of the Roses.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 120058,
+      "claim": "Muscarinic acetylcholine receptors are actylcholine receptors and they are important for biochemistry.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 195821,
+      "claim": "Jeong Hyeong-don is a comedian.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 184072,
+      "claim": "Kenneth Lonergan is a producer.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 69716,
+      "claim": "Rupert Murdoch is the Chairman of FOX News.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 174602,
+      "claim": "Gaga's second consecutive number-one record in the United States was Artpop.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 128071,
+      "claim": "The horse started to become domesticated around 4000 BC.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 216366,
+      "claim": "One Turkic language was the Chagatai language.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 115131,
+      "claim": "Jewell is best known for her song \"Harvest for the World.\"",
+      "label": "REFUTES"
+    },
+    {
+      "id": 175639,
+      "claim": "Fabian Nicieza was born December 3, 1967.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 49362,
+      "claim": "Birthday Song (2 Chainz song) was unable to feature Kanye West.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 102445,
+      "claim": "Aleister Crowley refused to be an occultist.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 182447,
+      "claim": "Epistemology tries to understand the justification of propositions and beliefs.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 150964,
+      "claim": "Knocked Up is a town.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 155992,
+      "claim": "Paris (Paris Hilton album) incorporates elements of a musical genre.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 103643,
+      "claim": "John Dolmayan is a bear.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 199745,
+      "claim": "Tijuana is in Northwestern Mexico.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 202956,
+      "claim": "Avenged Sevenfold is an album by a band from California.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 225300,
+      "claim": "Michaela Watkins mother's name is Michaela Suzanne Watkins.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 154637,
+      "claim": "Terry Crews played on the boat.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 102001,
+      "claim": "Jens Stoltenberg was Prime Minister of Norway once.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 156449,
+      "claim": "Edison Machine Works was set up to produce corpses.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 193890,
+      "claim": "Bea Arthur was a vegan.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 201075,
+      "claim": "Regina King is an anesthesiologist.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 205655,
+      "claim": "St. Anger is the first studio album by Metallica.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 96100,
+      "claim": "Jack Falahee is from a place.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 70961,
+      "claim": "The Gifted was modeled on Marvel Comics' X-Men abilities.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 192708,
+      "claim": "The Millers aired exclusively on NBC.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 21875,
+      "claim": "Prescott, Arizona is a town.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 21187,
+      "claim": "The Battle of France happened during World War II.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 153276,
+      "claim": "Daag stars Vanisri.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 192845,
+      "claim": "Ian Brennan produces media.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 92347,
+      "claim": "James VI and I was a major advocate of a single parliament for Ireland.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 65079,
+      "claim": "Duff McKagan is a fan of Aladdin.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 4179,
+      "claim": "The 14th Dalai Lama fled to India during the Tibetan uprising.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 22480,
+      "claim": "EA Black Box was based outside of Canada.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 191265,
+      "claim": "Jean-Michel Basquiat died in a restaurant.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 141587,
+      "claim": "The sixth most populous German state is Saxony.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 15913,
+      "claim": "Sheryl Lee reprised her role of Laura Palmer.",
+      "label": "SUPPORTS"
+    },
+    {
+      "id": 95665,
+      "claim": "Kesha's dog's name is Sidney Applebaum.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 191440,
+      "claim": "Keith Urban was only released on October 1, 1991.",
+      "label": "REFUTES"
+    },
+    {
+      "id": 50282,
+      "claim": "Leonard Nimoy is a husband.",
+      "label": "NOT ENOUGH INFO"
+    },
+    {
+      "id": 101715,
+      "claim": "Carlos Santana was ignored by critics in the nineties.",
+      "label": "REFUTES"
+    }
+  ]
+}
